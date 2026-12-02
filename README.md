@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Rohit Singh 👋
 
-<!--
-**rohit-singh-jpr/rohit-singh-jpr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BCA graduate from Amity University, based in Jaipur, India. I'm building my career in IT support and cybersecurity.
 
-Here are some ideas to get you started:
+## Skills
+- Python (basics), C (basics)
+- MS Excel (Pivot Tables, VLOOKUP/XLOOKUP), Google Sheets
+- Windows, Linux (basics)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- **Typing Speed Calculator (Python):** command-line app that measures typing speed (WPM) and accuracy
+
+## Currently learning
+- Networking fundamentals
+- Linux command line
+- Cybersecurity basics
+
+## Contact
+- Email: rohits80093@gmail.com
+- LinkedIn: www.linkedin.com/in/
+rohit-singh-804283254
